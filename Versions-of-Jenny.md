@@ -6,4 +6,4 @@ Jenny Alpha v2.1 (and all the previous versions of Jenny) was originally made by
 
 # Jenny Alpha v3.0
 Jenny Alpha v3.0 is the the first version of Jenny to use Antlr4. It is a complete rewrite of Jenny Alpha v3.0, and it is currently in development.<br><br>
-Jenny Alpha v3.0 marks a pivot in the goals of Jenny. Jenny remains as a stack based language, but no longer has the goal of being a systems programming language, but instead has the goal of being a general purpos language
+Jenny Alpha v3.0 marks a pivot in the goals of Jenny. Jenny remains as a stack based language, but no longer has the goal of being a systems programming language, but instead has the goal of being a general purpose language.
